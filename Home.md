@@ -7,7 +7,7 @@ CommunityOS is based on the latest releases of Raspbian, OctoPrint and a selecti
 * Current stable release of OctoPrint
 * Current stable release of Raspbian
 * mjpg-streamer with RaspiCam support
-* HAProxy configured for http://<hostname>.local access to OctoPrint's web interface
+* HAProxy configured for http://communityos.local access to OctoPrint's web interface
 * Common RaspberryPi touchscreens
 * Predefined printer profiles for Robo3D consumer printers
 * Many useful OctoPrint Plugins pre-configured
