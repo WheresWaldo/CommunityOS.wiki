@@ -1,5 +1,5 @@
 ![Robo CommunityOS](https://github.com/WheresWaldo/CommunityOS/blob/master/media/communityos.png)
-# Welcome to the Robo CommunityOS wiki!
+# Welcome to the CommunityOS wiki!
 ## What is CommunityOS
 CommunityOS is a RaspberryPi distribution designed to work as a replacement for RoboOS, used in Robo3D consumer printer models R2 and C2. It will also work on generic 3D printers being controlled by a RaspberryPi running OctoPrint.
 
