@@ -4,6 +4,6 @@
 
 [Building Images](https://github.com/WheresWaldo/CommunityOS/wiki/Building)
 
-    [Building on Debian / Raspbian / CommunityOS](https://github.com/WheresWaldo/CommunityOS/wiki/Debian)
+ [Building on Debian / Raspbian / CommunityOS](https://github.com/WheresWaldo/CommunityOS/wiki/Debian)
 
-    [Building on Ubuntu](https://github.com/WheresWaldo/CommunityOS/wiki/Ubuntu)
+ [Building on Ubuntu](https://github.com/WheresWaldo/CommunityOS/wiki/Ubuntu)
