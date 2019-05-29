@@ -1,5 +1,5 @@
 [Welcome to CommunityOS](https://github.com/WheresWaldo/CommunityOS/wiki)
 [CommunityOS Releases](https://github.com/WheresWaldo/CommunityOS/wiki/Releases)
 [Building Images](https://github.com/WheresWaldo/CommunityOS/wiki/Building)
-    [Building on Debian / Raspbian / CommunityOS](https://github.com/WheresWaldo/CommunityOS/wiki/Debian)
-	[Building on Ubuntu](https://github.com/WheresWaldo/CommunityOS/wiki/Ubuntu)
+[Building on Debian / Raspbian / CommunityOS](https://github.com/WheresWaldo/CommunityOS/wiki/Debian)
+[Building on Ubuntu](https://github.com/WheresWaldo/CommunityOS/wiki/Ubuntu)
