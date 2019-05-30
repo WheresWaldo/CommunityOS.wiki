@@ -15,3 +15,5 @@ CommunityOS build requires about 6.1 GB of free space available. You can build C
     ../../CustomPiOS/src/update-custompios-paths
     sudo modprobe loop
     sudo bash -x ./build_dist
+
+Note: The time for the build process will depend on the speed of your Internet connection. 20-40 minutes is a typical time frame as the build process will do a lot of software updates during the CommunityOS build.
