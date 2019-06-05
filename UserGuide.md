@@ -28,7 +28,9 @@ Once you see this image, open a web browser on your host computer. Navigate to U
     4) Click on **Next** and then click on the **Keep remote access 
        enabled** button
     5) Click on **Next** and decide on whether or not to enable anonymous 
-       tracking. Click on the appropriate button and then the **Next** button.
-    6) Read the warnings and cautions. Then click on the **Finish** button.
+       tracking. Click on the appropriate button and then the **Next** 
+       button.
+    6) Read the warnings and cautions. Then click on the **Finish** 
+       button.
 
 Once you have completed the configuration of Octoprint, then restart Octoprint.
