@@ -17,3 +17,17 @@ Power up the C2 / R2 printer. In around 30 seconds, you will see the **Community
 After roughly 1 minute (or slightly more), an stylish octopus image will appear stating that it is waiting on a connection to Octoprint (similar to this image):
 
 ![Octopus image](https://github.com/WheresWaldo/CommunityOS/blob/devel/media/octo.png)
+
+Once you see this image, open a web browser on your host computer. Navigate to URL **communityos.local**  Walk through the "first run" of Octoprint.
+
+    1) Click on the **Start** button
+    2) Enter **pi** as the user
+    3) Enter an Octoprint password. This password is separate from the RPi password. 
+      I recommend using the printer serial-number as the password. However, you can 
+      use something different.
+    4) Click on **Next** and then click on the **Keep remote access enabled** button
+    5) Click on **Next** and decide on whether or not to enable anonymous tracking.
+      Click on the appropriate button and then the **Next** button.
+    6) Read the warnings and cautions. Then click on the **Finish** button.
+
+Once you have completed the configuration of Octoprint, then restart Octoprint.
