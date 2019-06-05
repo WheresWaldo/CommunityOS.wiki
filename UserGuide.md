@@ -23,11 +23,12 @@ Once you see this image, open a web browser on your host computer. Navigate to U
     1) Click on the **Start** button
     2) Enter **pi** as the user
     3) Enter an Octoprint password. This password is separate from the 
-      RPi password. I recommend using the printer serial-number as the 
-      password. However, you can use something different.
-    4) Click on **Next** and then click on the **Keep remote access enabled** button
-    5) Click on **Next** and decide on whether or not to enable anonymous tracking.
-      Click on the appropriate button and then the **Next** button.
+       RPi password. I recommend using the printer serial-number as the 
+       password. However, you can use something different.
+    4) Click on **Next** and then click on the **Keep remote access 
+       enabled** button
+    5) Click on **Next** and decide on whether or not to enable anonymous 
+       tracking. Click on the appropriate button and then the **Next** button.
     6) Read the warnings and cautions. Then click on the **Finish** button.
 
 Once you have completed the configuration of Octoprint, then restart Octoprint.
