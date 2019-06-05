@@ -1,4 +1,4 @@
-# The CommunityOS user's guide
+# The CommunityOS user's guide overview
 
 This page is an overview on starting up CommunityOS for the first time. Creating a CommunityOS image and placing the image onto a SDcard is covered elsewhere in this Wiki.
 
