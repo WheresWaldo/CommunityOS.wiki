@@ -16,4 +16,4 @@ Power up the C2 / R2 printer. In around 30 seconds, you will see the **Community
 
 After roughly 1 minute (or slightly more), an stylish octopus image will appear stating that it is waiting on a connection to Octoprint (similar to this image):
 
-![Octopus image](https://github.com/WheresWaldo/CommunityOS/blob/devel/media/error-R2.png)
+![Octopus image](https://github.com/WheresWaldo/CommunityOS/blob/devel/media/octo.png)
