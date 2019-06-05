@@ -14,7 +14,7 @@ Remove the existing SDcard from the RPi and insert the CommunityOS SDcard in pla
 
 Power up the C2 / R2 printer. In around 30 seconds, you will see the **CommunityOS** logo on the screen.
 
-After roughly 1 minute (or slightly more), an stylish octopus image will appear stating that it is waiting on a connection to Octoprint (similar to this image):
+After roughly 1 minute (or slightly more), an stylish octopus image will appear stating that it is waiting on a connection to Octoprint:
 
 ![Octopus image](https://github.com/WheresWaldo/CommunityOS/blob/devel/media/octo.png)
 
