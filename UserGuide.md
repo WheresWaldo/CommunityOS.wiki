@@ -1,6 +1,6 @@
 # The CommunityOS user's guide
 
-Overview on starting up CommunityOS for the first time. Creating a CommunityOS image and placing the image onto a SDcard is covered elsewhere in this Wiki.
+This page is an overview on starting up CommunityOS for the first time. Creating a CommunityOS image and placing the image onto a SDcard is covered elsewhere in this Wiki.
 
 Before we get started with this walk-through, be sure to edit the communityos-wpa-supplicant.txt file mentioned [here](https://github.com/WheresWaldo/CommunityOS/wiki/Releases)
 
