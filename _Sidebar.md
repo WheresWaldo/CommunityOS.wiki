@@ -7,3 +7,5 @@
  [Building on Debian / Raspbian / CommunityOS](https://github.com/WheresWaldo/CommunityOS/wiki/Debian)
 
  [Building on Ubuntu](https://github.com/WheresWaldo/CommunityOS/wiki/Ubuntu)
+
+[User's Guide](https://github.com/WheresWaldo/CommunityOS/wiki/UserGuide)
