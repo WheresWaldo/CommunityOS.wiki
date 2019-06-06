@@ -9,3 +9,5 @@
  [Building on Ubuntu](https://github.com/WheresWaldo/CommunityOS/wiki/Ubuntu)
 
 [User's Guide Overview](https://github.com/WheresWaldo/CommunityOS/wiki/UserGuide)
+
+[User's Guide Octoprint](https://github.com/WheresWaldo/CommunityOS/wiki/OctoPrint)
