@@ -54,13 +54,24 @@ Next, select the GCODE Scripts menu:
 
 ![GCODE Scripts](https://github.com/WheresWaldo/CommunityOS/blob/devel/media/CommunityOS%20for%20Robo3D%20%5BOctoPrint%5D%20-%20Mozilla%20Firefox_011.png)
 
-Erase any existing script in all of the boxes. Copy over these scripts to their appropriate box (Swipe and Paste mouse operations)
+Erase any existing script in all of the boxes. Copy over the correct printer scripts to their appropriate box (Swipe and Paste mouse operations). The "before print job starts" script can be edited for the appropriate default settings per your printer.
+
+
+###  Octoprint scripts for a C2 Printer
 
 1. [Before print job starts](https://github.com/WheresWaldo/CommunityOS/blob/devel/media/before-print-job-starts.txt)
 2. [After print job completes](https://github.com/WheresWaldo/CommunityOS/blob/devel/media/after-print-job-completes.txt)
 3. [After print job is cancelled](https://github.com/WheresWaldo/CommunityOS/blob/devel/media/after-print-job-is-cancelled.txt)
 4. [After print job is paused](https://github.com/WheresWaldo/CommunityOS/blob/devel/media/after-print-job-is-paused.txt)
 5. [Before print job is resumed](https://github.com/WheresWaldo/CommunityOS/blob/devel/media/before-print-job-is-resumed.txt)
+
+### Octoprint scripts for a R2 Printer
+
+1. [Before print job starts](https://github.com/WheresWaldo/CommunityOS/blob/devel/media/R2-Before%20print%20job%20starts.txt)
+2. [After print job completes](https://github.com/WheresWaldo/CommunityOS/blob/devel/media/R2-After%20print%20job%20completes.txt)
+3. [After print job is cancelled](https://github.com/WheresWaldo/CommunityOS/blob/devel/media/R2-After%20print%20job%20is%20cancelled.txt)
+4. [After print job is paused](https://github.com/WheresWaldo/CommunityOS/blob/devel/media/R2-After%20print%20job%20is%20paused.txt)
+5. [Before print job is resumed](https://github.com/WheresWaldo/CommunityOS/blob/devel/media/R2-Before%20print%20job%20is%20resumed.txt)
 
 After you have finished all of these changes, click on the **Save** button.
 
