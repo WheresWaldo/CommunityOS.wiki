@@ -10,4 +10,4 @@
 
 [User's Guide Overview](https://github.com/WheresWaldo/CommunityOS/wiki/UserGuide)
 
-[User's Guide Octoprint](https://github.com/WheresWaldo/CommunityOS/wiki/OctoPrint)
+[User's Guide Raspberry Pi Configuration](https://github.com/WheresWaldo/CommunityOS/wiki/RPiConfig)
