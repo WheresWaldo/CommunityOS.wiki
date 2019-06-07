@@ -54,7 +54,7 @@ Next, select the GCODE Scripts menu:
 
 ![GCODE Scripts](https://github.com/WheresWaldo/CommunityOS/blob/devel/media/CommunityOS%20for%20Robo3D%20%5BOctoPrint%5D%20-%20Mozilla%20Firefox_011.png)
 
-Erase any existing script in all of the boxes. Copy over the correct printer scripts to their appropriate box (Swipe and Paste mouse operations). The "before print job starts" script can be edited for the appropriate default settings per your printer.
+Erase any existing script in all of the boxes. Copy over the correct printer scripts to their appropriate box (Swipe and Paste mouse operations). The "before print job starts" script can be edited while in this area of Octoprint for the appropriate default settings per your printer.
 
 
 ###  Octoprint scripts for a C2 Printer
