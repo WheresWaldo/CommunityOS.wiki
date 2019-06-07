@@ -2,11 +2,9 @@
 
 This page is an overview on starting up CommunityOS for the first time. Creating a CommunityOS image and placing the image onto a SDcard is covered elsewhere in this Wiki.
 
-Before we get started with this walk-through, be sure to edit the communityos-wpa-supplicant.txt file mentioned [here](https://github.com/WheresWaldo/CommunityOS/wiki/Releases)
+Before we get started with this walk-through, be sure to edit the _communityos-wpa-supplicant.txt_ file mentioned [here](https://github.com/WheresWaldo/CommunityOS/wiki/Releases)
 
-While you are at it, also check the communityos-hostname.txt file and make sure the contents says **communityos.local**
-
-If the communityos-hostname.txt file is empty, take a minute and edit the file. Add **communityos.local** to the file and save it out.
+While you are at it, check for the _communityos-hostname.txt_ file. If the file exists, delete it.
 
 At this point, the SDcard is ready to be inserted into the C2 / R2 printer's Raspberry Pi (RPi) computer.
 
