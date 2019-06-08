@@ -6,7 +6,7 @@ Before we get started with this walk-through, be sure to edit the _**communityos
 
 If you have more than one CommunityOS based printers on your network, you will need to give one or more of the printers a different network host name than the default of the URL _communityos.local_.
 
-In the same directory as _**communityos-wpa-supplicant.txt**_ and using a text editor [ _Linux -> nano; Windows -> notepad; Mac -> sublime_ ], enter the desired network host name (like _lazy-person.local_, or _second-printer.local_ as examples). Make sure the URL ends in "**_.local_**" just like the given examples.
+In the same directory as _**communityos-wpa-supplicant.txt**_ and using a text editor [ _Linux -> nano; Windows -> notepad; Mac -> sublime_ ], enter the desired network host name (like _lazy-person.local_ or _second-printer.local_ as examples). Make sure the URL ends in "**_.local_**" just like the given examples.
 
 Then save the URL as a file called _**communityos-hostname.txt**_ and exit the editor.
 
