@@ -8,7 +8,8 @@ First thing to be accomplished is the configuration of the CommunityOS on the Ra
 
 ## Configuring the Raspberry Pi
 
-Remote connect to the Raspberry Pi using **ssh pi@communityos.local**.
+Remote connect to the Raspberry Pi using **"ssh pi@communityos.local"**. If you have setup a different URL per the [Overview](https://github.com/WheresWaldo/CommunityOS/wiki/UserGuide) page, use the new URL like this **"ssh pi@(new URL)"**
+
 * For a Linux computer, open a terminal window and use the above command
 * For Windows or Mac computers, install the program called "**putty**" and follow their instructions
 
@@ -17,7 +18,10 @@ The default password is "raspberry".
 Once you have logged in, run the following command: **sudo raspi-config**
 Use the arrow, tab, and Enter keys to navigate and select items.
 
-1. Change the Raspberry Pi's password to match Octoprint's password. You should not leave the RPi password as the default for security reasons.
+1. Change the Raspberry Pi's password to match Octoprint's password. You should not leave the RPi password as the default password for security reasons.
+
+Skip step 2 if you have already changed the network hostname per the [Overview](https://github.com/WheresWaldo/CommunityOS/wiki/UserGuide) page
+
 2. If you have more than one 3D printer using Octoprint on the network,
    you should change the RPi's hostname. Doing so will prevent a hostname collision
    on your network.
