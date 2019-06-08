@@ -24,4 +24,4 @@ After roughly 1 minute (or slightly more), an stylish octopus image will appear 
 
 Once you see this image, open a web browser on your host computer. Navigate to URL **communityos.local**  _**( or the URL which you saved in the _communityos-hostname.txt_ file )**_  and walk through the ["first run"](https://github.com/WheresWaldo/CommunityOS/wiki/OctoFirstRun) of Octoprint.
 
-Once you have completed the configuration of Octoprint, then restart Octoprint.
+Once you have completed the first run configuration of Octoprint, then restart Octoprint.
