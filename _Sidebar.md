@@ -13,3 +13,5 @@
 [User's Guide Raspberry Pi Configuration](https://github.com/WheresWaldo/CommunityOS/wiki/RPiConfig)
 
 [User's Guide Menu Overview](https://github.com/WheresWaldo/CommunityOS/wiki/MenuOverView)
+
+[Appendix - Octoprint First Run with images]
