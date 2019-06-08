@@ -15,6 +15,6 @@ Please make sure to fill this screen out completely and answer accordingly. Befo
 
 You can safely disable usage tracking if you like. Leaving it enabled will allow OctoPrint's author to track just how OctoPrint is being used. No personal data is ever transmitted with the anonymous usage statistics. For details on what gets tracked, please refer to tracking.octoprint.org and also the Privacy Policy at tracking.octoprint.org. Clicking on the Next button will move you to the final Setup Wizard screen.
 
-https://github.com/WheresWaldo/CommunityOS/blob/devel/media/octoprint-setup-04.png
+![setup image 4](https://github.com/WheresWaldo/CommunityOS/blob/devel/media/octoprint-setup-04.png)
 
 At this point you have completed the Setup Wizard and clicking on Finish will take you to the default OctoPrint web interface. 
