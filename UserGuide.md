@@ -10,6 +10,8 @@ In the same directory as _**communityos-wpa-supplicant.txt**_ and using a text e
 
 Then save the URL as a file called _**communityos-hostname.txt**_ and exit the editor.
 
+Do a proper unmounting of the SDcard. The procedure will vary per the host computer's OS
+
 At this point, the SDcard is ready to be inserted into the C2 / R2 printer's Raspberry Pi (RPi) computer.
 
 Remove the existing SDcard from the RPi and insert the CommunityOS SDcard in place of it.
