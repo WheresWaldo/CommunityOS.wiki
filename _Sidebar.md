@@ -10,7 +10,7 @@
 
 [User's Guide Overview](https://github.com/WheresWaldo/CommunityOS/wiki/UserGuide)
 
-[User's Guide Raspberry Pi Configuration](https://github.com/WheresWaldo/CommunityOS/wiki/RPiConfig)
+[User's Guide Raspberry Pi & Octoprint Customizations](https://github.com/WheresWaldo/CommunityOS/wiki/RPiConfig)
 
 [User's Guide Menu Overview](https://github.com/WheresWaldo/CommunityOS/wiki/MenuOverView)
 
