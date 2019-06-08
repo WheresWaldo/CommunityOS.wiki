@@ -1,4 +1,4 @@
-# User's Guide to the Raspberry Pi / Octoprint Configuration
+# User's Guide to the Raspberry Pi / Octoprint Customizations
 
 If you haven't gone through the [Overview](https://github.com/WheresWaldo/CommunityOS/wiki/UserGuide) page, please do so now.
 
