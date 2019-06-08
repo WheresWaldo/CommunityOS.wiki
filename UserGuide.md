@@ -2,9 +2,13 @@
 
 This page is an overview on starting up CommunityOS for the first time. Creating a CommunityOS image and placing the image onto a SDcard is covered elsewhere in this Wiki.
 
-Before we get started with this walk-through, be sure to edit the _communityos-wpa-supplicant.txt_ file mentioned [here](https://github.com/WheresWaldo/CommunityOS/wiki/Releases)
+Before we get started with this walk-through, be sure to edit the _**communityos-wpa-supplicant.txt**_ file mentioned [here](https://github.com/WheresWaldo/CommunityOS/wiki/Releases)
 
-While you are at it, check for the _communityos-hostname.txt_ file. If the file exists, delete it.
+If you have more than one CommunityOS based printers on your network, you will need to give one or more of the printers a different network host name than the default of the URL _communityos.local_.
+
+In the same directory as _**communityos-wpa-supplicant.txt**_ and using a text editor [ _Linux -> nano; Windows -> notepad; Mac -> sublime_ ], enter the desired network host name (like _lazy-person.local_, or _second-printer.local_ as examples). Make sure the URL ends in "**_.local_**" just like the given examples.
+
+Then save the URL as a file called _**communityos-hostname.txt**_ and exit the editor.
 
 At this point, the SDcard is ready to be inserted into the C2 / R2 printer's Raspberry Pi (RPi) computer.
 
