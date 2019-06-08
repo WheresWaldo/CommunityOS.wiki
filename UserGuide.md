@@ -26,4 +26,4 @@ Once you see this image, open a web browser on your host computer. Navigate to U
 
 Once you have completed the first run configuration of Octoprint, then restart Octoprint.
 
-Then continue with the Raspberry Pi & Octoprint Customizations
+Then continue with the [Raspberry Pi & Octoprint Customizations](https://github.com/WheresWaldo/CommunityOS/wiki/RPiConfig)
