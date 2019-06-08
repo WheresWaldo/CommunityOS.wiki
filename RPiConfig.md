@@ -39,7 +39,7 @@ Disconnect from the RPi.
 Open a web browser to the appropriate URL. For a single printer, use the default of http://communityos.local
 Assuming you had a second printer and changed the hostname to "lazy", you would use http://lazy.local
 
-At this point, you have already finished the first-run through of Octoprint. Now log into Octoprint as **pi** and use the appropriate Octoprint password.
+At this point, you have already completed the [first-run](https://github.com/WheresWaldo/CommunityOS/wiki/OctoFirstRun) of Octoprint. Now log into Octoprint as **pi** and use the appropriate Octoprint password.
 
 At the top of the Octoprint webpage, click on the wrench icon to open the settings menu.
 The first page of the Settings menu is the Serial Connection menu:
