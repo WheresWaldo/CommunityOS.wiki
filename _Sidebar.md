@@ -14,4 +14,4 @@
 
 [User's Guide Menu Overview](https://github.com/WheresWaldo/CommunityOS/wiki/MenuOverView)
 
-[Appendix - Octoprint First Run with images]
+[Appendix - Octoprint First Run with images](https://github.com/WheresWaldo/CommunityOS/wiki/OctoFirstRun)
